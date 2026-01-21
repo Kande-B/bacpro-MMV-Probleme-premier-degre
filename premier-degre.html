@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Équations & Inéquations du 1er degré – Seconde Bac Pro MMV – Lycée Gustave Eiffel Varennes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #004d40;
+            color: white;
+            text-align: center;
+            padding: 1.8rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.3rem;
+        }
+
+        nav {
+            background: #00695c;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 1.5rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #004d40;
+            border-bottom: 3px solid #00695c;
+            padding-bottom: 0.6rem;
+        }
+
+        h3 {
+            color: #00695c;
+            margin-top: 1.5rem;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin: 1.5rem 0;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .exemple {
+            background: #e0f2f1;
+            padding: 1.2rem;
+            border-left: 6px solid #00695c;
+            margin: 1.2rem 0;
+        }
+
+        .equation {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+            margin: 1.8rem 0;
+            color: #d32f2f;
+        }
+
+        .reponse {
+            background: #e8f5e9;
+            padding: 1.2rem;
+            border-left: 6px solid #2e7d32;
+            margin: 1.2rem 0;
+            display: none;
+        }
+
+        button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 0.9rem 1.8rem;
+            font-size: 1.1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 0.8rem;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        .recap {
+            background: #fffde7;
+            padding: 1.4rem;
+            border-left: 6px solid #fbc02d;
+            margin: 1.5rem 0;
+        }
+
+        .recap h4 {
+            margin-top: 0;
+            color: #ef6c00;
+        }
+
+        .a-retenir {
+            background: #f1f8e9;
+            padding: 1.4rem;
+            border: 1px solid #aed581;
+            border-radius: 5px;
+            margin: 1.8rem 0;
+        }
+
+        .a-retenir ul {
+            margin: 0.5rem 0 0 1.5rem;
+            padding-left: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #004d40;
+            color: white;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.9rem;
+            }
+
+            nav a {
+                display: block;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Équations & Inéquations du 1er degré</h1>
+        <p>Seconde Bac Pro MMV – Maintenance des Matériels et des Véhicules<br>Lycée Gustave Eiffel – Varennes-sur-Seine
+            (77)</p>
+        <p>Module complet et autonome – Conforme programme officiel voie professionnelle</p>
+    </header>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#rappel">Rappel cycle 4</a>
+        <a href="#methode">Méthode</a>
+        <a href="#exemples">Exemples MMV</a>
+        <a href="#exercices">Exercices</a>
+    </nav>
+
+    <main>
+
+        <section id="accueil">
+            <h2>Bienvenue en seconde MMV !</h2>
+            <p>Objectif : traduire un problème réel rencontré en maintenance des matériels d’espaces verts, tondeuses,
+                tracteurs compacts, motoculteurs, engins hydrauliques, diagnostic moteur… en une équation ou inéquation
+                du premier degré à une inconnue, puis la résoudre et vérifier dans le contexte atelier.</p>
+            <p>Ce cours est autonome : les récapitulatifs des vidéos expliquent tout le contenu essentiel même sans les
+                regarder.</p>
+
+            <h3>Vidéo d'introduction (5 min)</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/Ilpsm1EbVrA" title="Cours Résolution équation 1er degré"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : Hans Amble – Maths au Lycée)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome de la vidéo</h4>
+                <p>Une équation du 1er degré est une égalité contenant une inconnue (x) au degré 1. Formes : ax + b = c
+                    ou ax + b = cx + d.</p>
+                <p>Principe : équilibre (comme équilibrer un circuit hydraulique ou une balance de diagnostic).</p>
+                <p>Exemples :</p>
+                <ul>
+                    <li>x + 7 = 12 → x = 5</li>
+                    <li>3x = 18 → x = 6</li>
+                    <li>4x + 5 = 21 → x = 4</li>
+                </ul>
+                <p>En MMV : calculer durée de fonctionnement, quantité d’huile, pression perdue, coût réparation, régime
+                    moteur, etc.</p>
+                <p>Toujours vérifier : solution positive ? Unité cohérente ? Réaliste en atelier ?</p>
+            </div>
+
+            <div class="a-retenir">
+                <h4>À retenir</h4>
+                <ul>
+                    <li>ax + b = cx + d</li>
+                    <li>Équilibre des deux côtés</li>
+                    <li>Vérification obligatoire (substitution + sens pro)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="rappel">
+            <h2>Rappel cycle 4 → Seconde MMV</h2>
+            <ul>
+                <li>Calcul littéral : 3(x + 2) = 3x + 6</li>
+                <li>Mise en équation : « 2 fois une quantité plus 5 = 17 » → 2x + 5 = 17</li>
+                <li>Résolution ax + b = 0</li>
+                <li>Droite graduée : points et intervalles</li>
+            </ul>
+
+            <h3>Vidéo rappel : Méthode balance</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/L6wv5ZtA8LY" title="Exercice résolution équation 1er degré"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : jaicompris.com)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome de la vidéo</h4>
+                <p>Méthode balance : même opération des deux côtés.</p>
+                <p>Exemples :</p>
+                <ul>
+                    <li>x + 9 = 15 → x = 6</li>
+                    <li>−5x = 20 → x = −4</li>
+                    <li>6x + 8 = 38 → x = 5</li>
+                </ul>
+                <p>Vérification systématique en remplaçant x.</p>
+            </div>
+
+            <div class="a-retenir">
+                <h4>À retenir</h4>
+                <ul>
+                    <li>x + a = b → x = b − a</li>
+                    <li>ax = b → x = b / a</li>
+                    <li>ax + b = c → x = (c − b)/a</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="methode">
+            <h2>Méthode de résolution</h2>
+            <ol>
+                <li>Choisir l’inconnue (t = temps, Q = quantité huile, P = pression…)</li>
+                <li>Traduire le problème en équation</li>
+                <li>Développer / réduire</li>
+                <li>Isoler x</li>
+                <li>Vérifier (sens physique : positif, réaliste en maintenance)</li>
+                <li>Inéquation : inverser si × ou ÷ négatif</li>
+            </ol>
+
+            <h3>Vidéo méthode complète</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/zPEFYGcDzQ8" title="Résoudre équation 1er degré Seconde"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : cours Galilée)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome</h4>
+                <p>Étapes :</p>
+                <ul>
+                    <li>ax + b = cx + d → (a − c)x = d − b → x = (d − b)/(a − c)</li>
+                </ul>
+                <p>Exemples :</p>
+                <ul>
+                    <li>5x + 8 = 2x + 20 → x = 4</li>
+                    <li>2(3x − 1) + 5 = 4x + 11 → x = 4</li>
+                </ul>
+                <p>Cas : identité ou contradiction.</p>
+            </div>
+
+            <h3>Vidéo inéquation</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/ycYfb8aHssY" title="Résoudre une inéquation Seconde"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : maths-et-tiques – Yvan Monka)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome</h4>
+                <p>Inéquation ax + b > c :</p>
+                <ul>
+                    <li>a > 0 → x > (c − b)/a</li>
+                    <li>a < 0 → inverser le sens</li>
+                </ul>
+                <p>Représentation sur droite graduée (intervalles).</p>
+            </div>
+        </section>
+
+        <section id="exemples">
+            <h2>Exemples concrets MMV</h2>
+
+            <div class="exemple">
+                <p><strong>Consommation essence tondeuse</strong><br>
+                    2,5 L/h en charge + 4 L au démarrage. Total consommé 19 L pour une session. Temps en charge t ?</p>
+                <p class="equation">2,5t + 4 = 19</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>2,5t = 15 → t = 6 h</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Pression hydraulique tracteur compact</strong><br>
+                    Perte 1,2 bar/m + 3 bars fixe. 10 m de flexible, pression finale 9 bars. Pression initiale P ?</p>
+                <p class="equation">P − 1,2×10 − 3 = 9</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>P = 9 + 12 + 3 = 24 bars</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Coût réparation lame tondeuse</strong><br>
+                    80 € MO fixe + 35 € par lame. Facturé 220 €. Nombre de lames n ?</p>
+                <p class="equation">35n + 80 = 220</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>35n = 140 → n = 4 lames</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Régime moteur motoculteur</strong><br>
+                    1200 tr/min ralenti + 400 tr/min par cran. Au cran 5 : 2800 tr/min. Combien de crans k ?</p>
+                <p class="equation">1200 + 400k = 2800</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>400k = 1600 → k = 4 crans</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Quantité huile moteur</strong><br>
+                    8 L base + 1,5 L par filtre changé. Total 14 L avec 3 filtres. Vérifier.</p>
+                <p class="equation">8 + 1,5×3 = 12,5 L (erreur possible : oubli d’une perte ou sur-remplissage)</p>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Budget réparation max</strong><br>
+                    120 € fixe + 45 € par pièce. Budget ≤ 420 €. Nb pièces max ? (inéquation)</p>
+                <p class="equation">120 + 45n ≤ 420</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>45n ≤ 300 → n ≤ 6,66 → 6 pièces max</p>
+                </div>
+            </div>
+
+            <!-- Ajoutez-en d’autres si besoin : débit hydraulique, usure courroie, temps charge batterie… -->
+        </section>
+
+        <section id="exercices">
+            <h2>Exercices MMV</h2>
+            <ol>
+                <li>Tondeuse : 3 L/h + 5 L démarrage. Total 23 L. Temps t ?</li>
+                <li>Circuit hydraulique : perte 0,9 bar/m + 4 bars fixe. 18 m, pression finale 11 bars. P initiale ?
+                </li>
+                <li>Réparation : 95 € fixe + 28 €/h. Budget 350 €. Heures max ? (inéquation)</li>
+                <li>Moteur : 1400 tr/min ralenti + 350 tr/min par cran. Régime 3150 tr/min. Nb crans ?</li>
+                <li>Crée ton problème réel (stage/TP) et pose l’équation ou inéquation.</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Conçu pour seconde Bac Pro MMV – Lycée Gustave Eiffel Varennes-sur-Seine<br>Mis à jour 2026 – Cours complet
+            autonome</p>
+    </footer>
+
+</body>
+
+</html>
